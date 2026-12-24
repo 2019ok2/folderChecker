@@ -1,0 +1,7 @@
+# 実行中に作られるもの（監視しているファイルの名前などが入る）
+logs/
+reports/
+state/
+
+# 自分用の設定（監視フォルダの場所が入る）。見本は config.sample.psd1
+config.psd1
